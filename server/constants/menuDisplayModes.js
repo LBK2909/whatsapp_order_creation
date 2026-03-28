@@ -1,0 +1,6 @@
+const MENU_DISPLAY_MODES = {
+  FLAT: 'FLAT',
+  CATEGORIZED: 'CATEGORIZED'
+}
+
+module.exports = { MENU_DISPLAY_MODES }
